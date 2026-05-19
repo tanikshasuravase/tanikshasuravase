@@ -1,16 +1,19 @@
-## Hi there 👋
+## About Me
 
-<!--
-**tanikshasuravase/tanikshasuravase** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Taniksha, a CSE student from Pune passionate about technology, AI/ML, and creative problem solving.
 
-Here are some ideas to get you started:
+🔹 Currently learning:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Data Structures & Algorithms
+* React
+* FastAPI
+* Machine Learning
+
+🔹 Working on:
+AI Resume Score Detector Project
+
+🔹 Interests:
+AI • Full Stack Development • UI Design • Open Source
+
+✨ I enjoy building projects that combine technology with real-world impact.
+
